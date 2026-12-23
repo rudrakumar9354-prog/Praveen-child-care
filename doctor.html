@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Doctor | {{ clinic.name }}{% endblock %}
+{% block content %}
+<section class="page-hero"><span class="eyebrow">ABOUT THE CLINIC</span><h1>Meet your child-care clinician</h1><p>Doctor details provided for this website. Please verify all credentials and experience with the clinic before publication.</p></section>
+<section class="profile">
+  <div class="avatar">Dr.</div><div><h2>{{ clinic.doctor }}</h2><p class="credentials">{{ clinic.qualifications }}</p><p><b>Experience:</b> {{ clinic.experience }}</p><p>For appointments and clinical advice, please contact the clinic directly.</p><a class="button" href="/contact">Contact clinic</a></div>
+</section>
+<div class="notice"><b>Important:</b> Website information is not a substitute for an in-person medical assessment.</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Contact | {{ clinic.name }}{% endblock %}
+{% block content %}
+<section class="page-hero"><span class="eyebrow">GET IN TOUCH</span><h1>Contact the clinic</h1><p>Please call the clinic to confirm availability before visiting.</p></section>
+<section class="contact-grid">
+ <div class="content-panel"><h2>{{ clinic.name }}</h2><p><b>Doctor:</b> {{ clinic.doctor }}</p><p><b>Address:</b><br>{{ clinic.address }}</p><h3>Clinic timings</h3>{% for hour in clinic.hours %}<p>{{ hour }}</p>{% endfor %}</div>
+ <div class="content-panel"><h2>Call the clinic</h2>{% for phone in clinic.phones %}<p class="phone"><a href="tel:{{ phone }}">{{ phone }}</a></p>{% endfor %}<p class="small">Please verify phone numbers, address and timings before publishing this website.</p></div>
+</section>
+{% endblock %}

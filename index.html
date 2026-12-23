@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ clinic.name }} | Child Care{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">CHILD HEALTH • PARENT GUIDANCE</span>
+    <h1>Every child deserves<br><em>careful, compassionate care.</em></h1>
+    <p>Clinic information and general child-health guidance for parents and caregivers.</p>
+    <div class="actions"><a class="button" href="/contact">Clinic contact</a><a class="button secondary" href="/doctor">Meet the doctor</a></div>
+  </div>
+  <div class="hero-art"><div class="cross">✚</div><div class="art-note">Growing with<br><b>care & confidence</b></div><div class="orbit"></div></div>
+</section>
+<section class="section">
+  <div class="section-heading"><span class="eyebrow">EXPLORE</span><h2>Helpful information for families</h2></div>
+  <div class="cards">
+    <a class="card" href="/vaccination"><span class="card-icon">♡</span><h3>Vaccination</h3><p>General information about routine immunisation. Confirm each child's schedule with a clinician.</p><b>Explore →</b></a>
+    <a class="card" href="/care"><span class="card-icon">✿</span><h3>Child care & safety</h3><p>Basic wellbeing and safety reminders for parents and caregivers.</p><b>Explore →</b></a>
+    <a class="card" href="/faq"><span class="card-icon">?</span><h3>Parent FAQs</h3><p>Answers to common questions, with guidance on when to seek medical help.</p><b>Explore →</b></a>
+  </div>
+</section>
+<section class="notice"><strong>Medical emergency?</strong><p>For severe or rapidly worsening symptoms, seek urgent medical care or contact local emergency services. Do not wait for a website response.</p></section>
+{% endblock %}
