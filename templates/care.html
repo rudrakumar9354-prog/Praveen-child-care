@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Child Care | {{ clinic.name }}{% endblock %}
+{% block content %}
+<section class="page-hero"><span class="eyebrow">PARENT GUIDANCE</span><h1>Everyday child care & safety</h1><p>General reminders for parents and caregivers. Your child's clinician can advise based on their age and needs.</p></section>
+<div class="cards">
+ <article class="card"><span class="card-icon">☼</span><h3>Healthy routines</h3><p>Support age-appropriate sleep, balanced meals, hand hygiene, play and regular check-ups.</p></article>
+ <article class="card"><span class="card-icon">♡</span><h3>Newborn care</h3><p>Attend newborn follow-ups and ask your clinician about feeding, warmth, safe sleep and warning signs.</p></article>
+ <article class="card"><span class="card-icon">✚</span><h3>Medicines & nebulisation</h3><p>Use medicines or nebulisation only as advised by a qualified clinician. Do not self-prescribe or share medicines.</p></article>
+</div>
+<div class="notice urgent"><b>Seek urgent medical assessment</b><p>Get urgent help if a child has difficulty breathing, blue lips, a seizure, unusual severe drowsiness, cannot feed, or is rapidly getting worse. A temperature of 38°C or higher in an infant under 3 months needs prompt medical assessment.</p></div>
+{% endblock %}

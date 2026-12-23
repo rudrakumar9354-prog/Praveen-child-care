@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Praveen Child Care clinic information and child health education.">
+  <title>{% block title %}{{ clinic.name }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/"> <span class="brand-mark">✚</span><span>{{ clinic.name }}<small>Care • Guidance • Vaccination</small></span></a>
+  <nav>
+    <a href="/">Home</a><a href="/doctor">Doctor</a><a href="/vaccination">Vaccination</a>
+    <a href="/care">Child Care</a><a href="/faq">FAQs</a><a class="nav-cta" href="/contact">Contact</a>
+  </nav>
+</header>
+<main>{% block content %}{% endblock %}</main>
+<footer>
+  <strong>{{ clinic.name }}</strong>
+  <p>Educational information only. This website does not provide diagnosis or prescriptions.</p>
+  <p>© {{ clinic.name }}</p>
+</footer>
+</body>
+</html>
