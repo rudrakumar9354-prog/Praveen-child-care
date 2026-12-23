@@ -1,36 +1,27 @@
-# Praveen Child Care — Website
+# Praveen Child Care — Professional bilingual website
 
-## Windows 10 par local run
-1. Python 3 install karein.
-2. ZIP extract karein.
-3. Project folder me Command Prompt kholein.
-4. Ye commands chalayein:
+## Features
+- Hindi / English language switch (session-based)
+- Responsive professional layout for mobile and desktop
+- Home, Doctor, Vaccination, Child Care, FAQ and Contact pages
+- Clinic phone links and address / timing information
+- Video section placeholder; actual approved MP4 files must be added separately
 
+## Local run (Windows)
 ```bat
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 python app.py
 ```
+Open http://127.0.0.1:5000
 
-5. Browser me `http://127.0.0.1:5000` kholein.
+## Render
+Build command: `pip install -r requirements.txt`
+Start command: `gunicorn app:app`
 
-## GitHub par upload
-Repository `Praveen-child-care` kholein → Add file → Upload files.
-ZIP ko pehle extract karein; extracted folder ke andar ki files/folders upload karein.
-`app.py`, `content.py`, `requirements.txt`, `render.yaml` repository ke root me hone chahiye.
-Commit changes karein.
+## Add AI presenter videos
+Only add videos created with permission and reviewed by the clinic. Put approved MP4 files in `static/video/` and then update the video placeholder in `templates/index.html` with a `<video controls>` element. Clearly label presenters as AI-generated; do not imply they are the actual doctor.
 
-## Render par deploy
-1. Render dashboard kholein aur GitHub connect karein.
-2. New + → Web Service → `Praveen-child-care` repository select karein.
-3. Runtime: Python; Build Command: `pip install -r requirements.txt`;
-   Start Command: `gunicorn app:app`.
-4. Deploy karein. Successful deployment par Render public URL dega.
-
-## Important before public launch
-- Doctor se name, qualifications, experience, address, phone numbers aur timings verify karayein.
-- Har medical text ko doctor se approve karayein.
-- Is starter website me patient data collection ya online diagnosis nahi hai.
-- Videos abhi add nahi kiye gaye hain. Doctor ki permission ke bina unka face/voice clone na karein.
-- Free hosting me sleep/availability limits ho sakti hain; clinic ke critical use ke liye reliability check karein.
+## Before public use
+Doctor/clinic must verify the name, qualifications, experience, phone numbers, address, timings and every medical statement. This site is educational only, not diagnosis or treatment. The current video area is a placeholder; no video files are included.
